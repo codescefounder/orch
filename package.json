@@ -1,0 +1,29 @@
+{
+  "name": "orch",
+  "version": "0.1.0",
+  "description": "Open-source DevOps & DevSecOps CLI and Host-LLM MCP Orchestrator with secret-safe scanning, built-in security standards, scanner adapters, and guarded remediation.",
+  "license": "MIT",
+  "main": "src/index.js",
+  "bin": {
+    "orch": "./bin/cli.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "test": "node --test test/orchestrator.test.js",
+    "mcp": "node bin/cli.js mcp",
+    "doctor": "node bin/cli.js doctor"
+  },
+  "keywords": [
+    "mcp",
+    "devops",
+    "devsecops",
+    "security",
+    "cli",
+    "orchestrator",
+    "secret-scanning",
+    "docker",
+    "ai-agent"
+  ]
+}
